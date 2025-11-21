@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.1.0-preview.10](https://github.com/mister-ben/vjs-10-monorepo/compare/@videojs/icons@0.1.0-preview.9...@videojs/icons@0.1.0-preview.10) (2025-11-21)
+
+
+### Bug Fixes
+
+* **packages:** update version badges ([#138](https://github.com/mister-ben/vjs-10-monorepo/issues/138)) ([22d9cb6](https://github.com/mister-ben/vjs-10-monorepo/commit/22d9cb64f2e5b9601a2039bb166dbe3fee6a1b3e))
+* **root:** add videojs keyword to package.json ([4a9f8b2](https://github.com/mister-ben/vjs-10-monorepo/commit/4a9f8b2ad6fb27b463dcfe8d1a5fd883c9fa21d1))
+* **site:** update discord link ([#170](https://github.com/mister-ben/vjs-10-monorepo/issues/170)) ([bb10294](https://github.com/mister-ben/vjs-10-monorepo/commit/bb10294419439fb02df650f3e7f7c5496ecc3a73))
+
 ## [0.1.0-preview.9](https://github.com/videojs/v10/compare/@videojs/icons@0.1.0-preview.8...@videojs/icons@0.1.0-preview.9) (2025-11-18)
 
 

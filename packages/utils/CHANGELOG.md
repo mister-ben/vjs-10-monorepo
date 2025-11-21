@@ -1,5 +1,22 @@
 # Changelog
 
+## [0.1.0-preview.10](https://github.com/mister-ben/vjs-10-monorepo/compare/@videojs/utils@0.1.0-preview.9...@videojs/utils@0.1.0-preview.10) (2025-11-21)
+
+
+### Features
+
+* add console banner ([#186](https://github.com/mister-ben/vjs-10-monorepo/issues/186)) ([072b0de](https://github.com/mister-ben/vjs-10-monorepo/commit/072b0dece76289d7d4215907ce70b36debbb78bc))
+* idiomatic html markup, use popover API, add safe polygon utility ([#143](https://github.com/mister-ben/vjs-10-monorepo/issues/143)) ([419911f](https://github.com/mister-ben/vjs-10-monorepo/commit/419911f2f2b9f505700f5becb623bfe12e3878aa))
+* use anchor API for html elements ([#174](https://github.com/mister-ben/vjs-10-monorepo/issues/174)) ([4a2d580](https://github.com/mister-ben/vjs-10-monorepo/commit/4a2d580bb3db35d17d89827326617d0bd2c54499))
+
+
+### Bug Fixes
+
+* **packages:** update version badges ([#138](https://github.com/mister-ben/vjs-10-monorepo/issues/138)) ([22d9cb6](https://github.com/mister-ben/vjs-10-monorepo/commit/22d9cb64f2e5b9601a2039bb166dbe3fee6a1b3e))
+* **root:** add videojs keyword to package.json ([4a9f8b2](https://github.com/mister-ben/vjs-10-monorepo/commit/4a9f8b2ad6fb27b463dcfe8d1a5fd883c9fa21d1))
+* **site:** update discord link ([#170](https://github.com/mister-ben/vjs-10-monorepo/issues/170)) ([bb10294](https://github.com/mister-ben/vjs-10-monorepo/commit/bb10294419439fb02df650f3e7f7c5496ecc3a73))
+* **utils:** remove unnecessary keyboard utils ([#146](https://github.com/mister-ben/vjs-10-monorepo/issues/146)) ([b737758](https://github.com/mister-ben/vjs-10-monorepo/commit/b737758453c7a932c646137d92bb5303e251ca4b))
+
 ## [0.1.0-preview.9](https://github.com/videojs/v10/compare/@videojs/utils@0.1.0-preview.8...@videojs/utils@0.1.0-preview.9) (2025-11-18)
 
 
